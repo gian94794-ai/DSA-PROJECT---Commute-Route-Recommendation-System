@@ -1,0 +1,47 @@
+Silangan,Banaba,Tricycle,13,13
+Silangan,Tamak,Tricycle,13,10
+Silangan,Padre Garcia Bayan,Tricycle,20,15
+Silangan,Payapa,Tricycle,35,25
+Silangan,Quilo-Quilo,Tricycle,50,40
+Silangan,Manggas,Tricycle,20,25
+Silangan,Castillo,Tricycle,40,30
+Silangan,San Miguel,Tricycle,50,40
+Silangan,San Felipe,Tricycle,50,36
+Silangan,Maugat-West,Tricycle,50,33
+Silangan,Maugat-East,Tricycle,45,40
+
+Kanluran,Banaba,Tricycle,13,10
+Kanluran,Tamak,Tricycle,13,15
+Kanluran,Padre Garcia Bayan,Tricycle,20,20
+Kanluran,Payapa,Tricycle,30,20
+Kanluran,Quilo-Quilo,Tricycle,30,22
+Kanluran,Manggas,Tricycle,30,25
+Kanluran,Castillo,Tricycle,35,32
+Kanluran,San Miguel,Tricycle,45,34
+Kanluran,San Felipe,Tricycle,55,32
+Kanluran,Maugat-West,Tricycle,50,33
+Kanluran,Maugat-East,Tricycle,50,40
+
+Pook,Banaba,Tricycle,15,10
+Pook,Tamak,Tricycle,15,9
+Pook,Padre Garcia Bayan,Tricycle,20,28
+Pook,Payapa,Tricycle,25,22
+Pook,Quilo-Quilo,Tricycle,30,28
+Pook,Manggas,Tricycle,30,25
+Pook,Castillo,Tricycle,40,35
+Pook,San Miguel,Tricycle,30,28
+Pook,San Felipe,Tricycle,40,34
+Pook,Maugat-West,Tricycle,50,35
+Pook,Maugat-East,Tricycle,50,37
+
+Manggahan,Banaba,Tricycle,20,12
+Manggahan,Tamak,Tricycle,20,17
+Manggahan,Padre Garcia Bayan,Tricycle,20,18
+Manggahan,Payapa,Tricycle,25,20
+Manggahan,Quilo-Quilo,Tricycle,30,20
+Manggahan,Manggas,Tricycle,32,24
+Manggahan,Castillo,Tricycle,40,31
+Manggahan,San Miguel,Tricycle,42,34
+Manggahan,San Felipe,Tricycle,45,36
+Manggahan,Maugat-West,Tricycle,50,30
+Manggahan,Maugat-East,Tricycle,50,34pook,banaba,tricycle,20,6
